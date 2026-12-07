@@ -1,0 +1,18 @@
+# KiCad local / generated files
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+.history/
+# exported fabrication output (generate from the KiCad files)
+**/gerbers/*.zip
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini

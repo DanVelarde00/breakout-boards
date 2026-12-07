@@ -1,0 +1,15 @@
+References,Qty,Value,Footprint,Notes
+C3 C4 C5,3,1uF,C_0603_1608Metric,
+C6 C10 C11,3,0.1uF,C_0603_1608Metric,
+C7,1,4.7nF,C_0603_1608Metric,COM pin cap (C0G/X7R)
+C8 C9,2,470pF,C_0603_1608Metric,"C0G/NP0, sensor tank caps (next to U1)"
+C12 C13,0,DNP,C_0402_1005Metric,Do not fit (optional cap position at each coil)
+J1,1,Conn_01x08_Pin,PinHeader_1x08_P2.54mm_Vertical,"2.54 mm pin header, host connector"
+J2,1,Conn_01x04_Pin,PinHeader_1x04_P2.54mm_Vertical,"2.54 mm pin header, sensor connector"
+J3 J4,2,Conn_01x02_Pin,PinHeader_1x02_P2.54mm_Vertical,2.54 mm pin header on each snap-off sensor
+Q1 Q2,2,BSS138,SOT-23,"N-MOSFET, I2C level shift"
+R3 R8,2,10k,R_0603_1608Metric,
+R4 R5 R6 R7,4,4.7K,R_0603_1608Metric,
+U1,1,LDC2112PWR,TSSOP-16_4.4x5mm_P0.65mm,"TI LDC2112, TSSOP-16"
+U2,1,MCP1700x-180xxTT,SOT-23,1.8 V LDO (e.g. MCP1700T-1802E/TT)
+U3,1,TXU0304PW,TSSOP-14_4.4x5mm_P0.65mm,"TI TXU0304 level translator, TSSOP-14"

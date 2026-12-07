@@ -1,0 +1,60 @@
+** Drc report for LDC2112_Breakout_clean.kicad_pcb **
+** Created on 2026-12-06T20:36:33 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 8 DRC violations **
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(163.3500 mm, 72.1800 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(163.3500 mm, 91.1800 mm): Footprint J4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(139.5000 mm, 80.5000 mm): Reference field of R7
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(143.0000 mm, 76.5000 mm): Reference field of R4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(133.5000 mm, 92.7500 mm): PCB text 'VCC
+
+GND
+
+SDA
+
+SCL
+
+OUT0
+
+OUT1
+
+INTB
+
+LPWR' on F.Silkscreen
+    @(136.6375 mm, 84.0700 mm): Polygon of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(148.0000 mm, 80.0000 mm): Reference field of U1
+    @(145.5525 mm, 79.5400 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(151.7225 mm, 84.5550 mm): Polygon of U1 on F.Silkscreen
+    @(151.9900 mm, 85.1406 mm): Segment of C5 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.7225 mm, 84.5550 mm): Polygon of U1 on F.Silkscreen
+    @(152.5000 mm, 84.2250 mm): Pad 2 [GND] of C5 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
